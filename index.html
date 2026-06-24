@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="404 — Page not found. Animated cosmic 404 error page by menarzullayev.">
+
+    <title>404 — Lost in Space</title>
+
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+
+    <meta property="og:type"         content="website">
+    <meta property="og:title"        content="404 — Lost in Space">
+    <meta property="og:description"  content="Animated cosmic 404 error page. Glitch text, parallax, click particles.">
+    <meta property="og:image"        content="https://404.bugvector.uz/assets/og-image.png">
+    <meta property="og:url"          content="https://404.bugvector.uz">
+    <meta name="twitter:card"        content="summary_large_image">
+    <meta name="twitter:image"       content="https://404.bugvector.uz/assets/og-image.png">
+
+    <link rel="stylesheet" href="./assets/css/style.min.css">
+</head>
+<body>
+    <!-- Stars — box-shadow set by JS -->
+    <div class="stars" id="stars" aria-hidden="true"></div>
+
+    <!-- Geometric rings -->
+    <div class="rings" data-depth="0.2" aria-hidden="true">
+        <div class="ring"></div>
+        <div class="ring"></div>
+        <div class="ring"></div>
+        <div class="ring"></div>
+    </div>
+
+    <!-- Floating shapes -->
+    <div class="floaters" id="floaters" data-depth="0.4" aria-hidden="true"></div>
+
+    <!-- Main content -->
+    <main class="content" data-depth="0.7">
+        <div class="digits" role="img" aria-label="Error 404">
+            <span class="digit" data-text="4">4</span>
+            <span class="digit" data-text="0">0</span>
+            <span class="digit" data-text="4">4</span>
+        </div>
+        <p class="subtitle">Lost in space &mdash; page not found</p>
+        <a href="/" class="home-btn" aria-label="Go to homepage">&#x2190; Go Home</a>
+        <p class="hint">Click anywhere &bull; Move mouse</p>
+    </main>
+
+    <script type="module" src="./assets/js/main.js"></script>
+</body>
+</html>
